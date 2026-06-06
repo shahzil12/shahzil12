@@ -1,0 +1,67 @@
+/* Custom Global Variables */
+:root {
+    --bg-dark-hero: #0f172a;
+    --accent-color: #0ea5e9; /* Sleek modern tech-cyan */
+    --accent-hover: #0284c7;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+.text-accent {
+    color: var(--accent-color) !important;
+}
+
+.btn-accent {
+    background-color: var(--accent-color);
+    color: #fff;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-accent:hover {
+    background-color: var(--accent-hover);
+    color: #fff;
+}
+
+/* Custom Bottom Accent Borders for Headings */
+.heading-border {
+    position: relative;
+    padding-bottom: 12px;
+}
+.heading-border::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background-color: var(--accent-color);
+    border-radius: 2px;
+}
+
+/* Hero Customizations */
+#hero {
+    background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), 
+                url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1470') no-repeat center center/cover;
+    height: 85vh;
+}
+
+/* Card Interactive Hover Effects */
+.skill-card, .project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #ffffff;
+}
+
+.skill-card:hover, .project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12) !important;
+}
+
+.social-icon:hover {
+    color: var(--accent-color) !important;
+    transition: color 0.2s ease;
+}
